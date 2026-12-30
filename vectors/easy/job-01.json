@@ -1,0 +1,21 @@
+{
+  "name": "easy-01",
+  "note": "synthetic easy-target job; exactly one hit in the window",
+  "header": "db14a1fc2698e944e20974dbe012a393d9e55d7037b750638bf4144d61560b2a530ba859d983bc807ecf9611a8d37536271835e1ec9b53a28866256779e98ae9ce65c73701f15365ffff001d98290100",
+  "midstate": [
+    "ee3d7cf1",
+    "b78b2370",
+    "48a7fd50",
+    "b3f07fbc",
+    "4cc39d3d",
+    "9062f1d5",
+    "2b37a999",
+    "85e96d37"
+  ],
+  "block2": "ce65c73701f15365ffff001d98290100800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000280",
+  "target": "0000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "start_nonce": 75684,
+  "expected_nonce": 76184,
+  "expected_digest": "61a73eb68edebc49d550b9d4b740f482dd578228602b214314a67f80921f0000",
+  "expected_hash_number": "00001f92807fa61443212b60288257dd82f440b7d4b950d549bcde8eb63ea761"
+}

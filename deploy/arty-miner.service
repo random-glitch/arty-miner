@@ -1,0 +1,16 @@
+[Unit]
+Description=arty-miner stratum bridge (BCH solo)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/arty-miner
+ExecStart=/usr/bin/python3 -m bridge.server --config %h/.config/arty-miner/env
+Restart=always
+RestartSec=10
+# the boards can disappear and come back (reflash); never give up
+StartLimitIntervalSec=0
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,11 @@
+build/
+*.bit
+*.bin
+*.dcp
+*.vcd
+.venv/
+__pycache__/
+*.pyc
+.env
+# generated sim fuzz table (deterministic: scripts/gen_sim_vectors.py)
+sim/fuzz.tbl
